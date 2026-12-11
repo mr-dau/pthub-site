@@ -1,39 +1,48 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PTHub kết nối người tập và huấn luyện viên cá nhân trên một nền tảng thể hình hiện đại.">
+    <meta name="description" content="PTHub connects people who train with personal trainers on a modern fitness platform.">
     <meta name="theme-color" content="#0a0a0a">
-    <title>PTHub — Kết nối để tập luyện tốt hơn</title>
+    <title>PTHub — Connect and Train Better</title>
+    <link rel="canonical" href="https://www.pthub.io.vn/">
+    <link rel="alternate" hreflang="en" href="https://www.pthub.io.vn/">
+    <link rel="alternate" hreflang="vi" href="https://www.pthub.io.vn/vi/">
+    <link rel="alternate" hreflang="x-default" href="https://www.pthub.io.vn/">
     <link rel="icon" href="./assets/images/logo/logo512.png" type="image/png">
     <link rel="stylesheet" href="./assets/css/styles.css">
     <script src="./assets/js/main.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="./" aria-label="PTHub — Trang chủ">
-          <img src="./assets/images/logo/logo2.png" alt="Logo PTHub" width="800" height="800">
+        <a class="brand" href="./" aria-label="PTHub — Home">
+          <img src="./assets/images/logo/logo2.png" alt="PTHub logo" width="800" height="800">
         </a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Mở menu" data-menu-button>
+        <div class="language-switch" role="group" aria-label="Website language">
+          <a href="./" lang="en" aria-label="English" aria-current="page">EN</a>
+          <span aria-hidden="true">/</span>
+          <a href="./vi/" lang="vi" aria-label="Tiếng Việt" data-language-alternate>VI</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open menu" data-menu-button>
           <span></span>
         </button>
-        <nav class="site-nav" id="site-navigation" aria-label="Điều hướng chính" data-site-navigation data-open="false">
-          <a href="#doi-tuong">Dành cho ai</a>
-          <a href="#ung-dung">Khám phá ứng dụng</a>
-          <a href="./privacy/">Chính sách bảo mật</a>
-          <a href="./terms/">Điều khoản sử dụng</a>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-site-navigation data-open="false">
+          <a href="#doi-tuong">Who It’s For</a>
+          <a href="#ung-dung">Explore the App</a>
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./terms/">Terms of Service</a>
           <div class="download-dropdown" data-download-dropdown>
             <button class="download-button" type="button" aria-expanded="false" aria-controls="app-download-menu" aria-haspopup="true" data-download-button>
-              <span>Tải ứng dụng</span>
+              <span>Download the App</span>
               <svg class="download-chevron" viewBox="0 0 20 20" aria-hidden="true">
                 <path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
               </svg>
             </button>
-            <ul class="download-menu" id="app-download-menu" aria-label="Liên kết tải ứng dụng" data-download-menu hidden>
+            <ul class="download-menu" id="app-download-menu" aria-label="App download links" data-download-menu hidden>
               <li>
                 <a href="https://apps.apple.com/vn/app/pthub/id6758536469" target="_blank" rel="noopener noreferrer">
                   <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -64,13 +73,13 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">PTHUB – HUẤN LUYỆN VIÊN QUANH BẠN</p>
-            <h1 id="hero-title">Kết nối với HLV.<span>Tập luyện có hệ thống.</span></h1>
-            <p>PTHub giúp bạn tìm kiếm và kết nối với huấn luyện viên Gym, Yoga, Boxing và nhiều bộ môn thể thao khác. Đồng thời hỗ trợ quản lý lịch tập, lưu giữ nhật ký và theo dõi hành trình tập luyện trên một nền tảng.</p>
-            <a class="button" href="#doi-tuong">Khám phá PTHub</a>
+            <p class="eyebrow">PTHUB — TRAINERS NEAR YOU</p>
+            <h1 id="hero-title">Connect with trainers.<span>Train systematically.</span></h1>
+            <p>PTHub helps you find and connect with trainers in gym training, yoga, boxing, and many other sports. It also helps you manage your training schedule, keep a workout log, and track your training journey on one platform.</p>
+            <a class="button" href="#doi-tuong">Explore PTHub</a>
           </div>
           <div class="media-placeholder hero-media">
-            <img src="./assets/images/app/hero-fitness.png" alt="PTHub kết nối người tập với huấn luyện viên quanh bạn" width="2307" height="2688" decoding="async" fetchpriority="high">
+            <img src="./assets/images/app/hero-fitness.png" alt="PTHub connects people who train with trainers near you" width="2307" height="2688" decoding="async" fetchpriority="high">
           </div>
         </div>
       </section>
@@ -78,33 +87,33 @@
       <section class="audiences" id="doi-tuong" aria-labelledby="audiences-title">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">PTHub dành cho ai?</p>
-            <h2 id="audiences-title">Một ứng dụng cho PT và người tập.</h2>
-            <p>Kết nối trực tiếp, quản lý tập luyện tập trung và theo dõi tiến độ rõ ràng.</p>
+            <p class="eyebrow">Who Is PTHub For?</p>
+            <h2 id="audiences-title">One app for trainers and people who train.</h2>
+            <p>Connect directly, manage training in one place, and track progress clearly.</p>
           </div>
           <div class="audience-grid">
             <article class="audience-card">
               <div class="audience-media">
-                <img src="./assets/images/app/fitness-user.jpeg" alt="Màn hình PTHub dành cho người tập tìm kiếm huấn luyện viên" width="1242" height="2688" loading="lazy" decoding="async">
+                <img src="./assets/images/app/fitness-user.jpeg" alt="PTHub screen for people who train to find trainers" width="1242" height="2688" loading="lazy" decoding="async">
               </div>
               <div class="audience-content">
-                <span class="audience-index">01 / NGƯỜI TẬP</span>
-                <h3>Tìm HLV phù hợp với bạn.</h3>
+                <span class="audience-index">01 / PEOPLE WHO TRAIN</span>
+                <h3>Find the right trainer for you.</h3>
                 <ul class="feature-list">
-                  <li>Khám phá hồ sơ huấn luyện viên Gym, Yoga, Boxing và các bộ môn khác.</li>
-                  <li>Kết nối trực tiếp, nhận lịch tập, theo dõi chỉ số cơ thể và lưu giữ lịch sử tập luyện qua từng giai đoạn.</li>
+                  <li>Explore trainer profiles for gym training, yoga, boxing, and other disciplines.</li>
+                  <li>Connect directly, receive your training schedule, track body metrics, and keep a training history through each stage.</li>
                 </ul>
               </div>
             </article>
             <article class="audience-card">
               <div class="audience-media">
-                <img src="./assets/images/app/personal-trainer.jpeg" alt="Màn hình PTHub dành cho huấn luyện viên quản lý học viên" width="1242" height="2688" loading="lazy" decoding="async">
+                <img src="./assets/images/app/personal-trainer.jpeg" alt="PTHub screen for trainers to manage their clients" width="1242" height="2688" loading="lazy" decoding="async">
               </div>
               <div class="audience-content">
-                <span class="audience-index">02 / HUẤN LUYỆN VIÊN</span>
-                <h3>Quản lý học viên chuyên nghiệp.</h3>
+                <span class="audience-index">02 / TRAINERS</span>
+                <h3>Manage your clients professionally.</h3>
                 <ul class="feature-list">
-                  <li>Dù bạn là PT Gym, HLV Yoga, Boxing hay huấn luyện các bộ môn khác, PTHub hỗ trợ xây dựng hồ sơ, quản lý học viên, sắp xếp lịch tập, giao buổi tập và theo dõi tiến độ.</li>
+                  <li>Whether you are a gym personal trainer, a yoga or boxing trainer, or coach another discipline, PTHub helps you build a profile, manage clients, arrange training schedules, assign workout sessions, and track progress.</li>
                 </ul>
               </div>
             </article>
@@ -116,26 +125,26 @@
         <div class="container app-grid">
           <div class="app-copy">
             <div class="section-heading">
-              <p class="eyebrow">Khám phá ứng dụng</p>
-              <h2 id="app-title">Kết nối, quản lý và theo dõi tập luyện.</h2>
-              <p>Từ tìm kiếm huấn luyện viên đến quản lý lịch tập, nhật ký và tiến độ, PTHub giúp người tập và HLV theo dõi hoạt động huấn luyện tập trung trên một nền tảng.</p>
+              <p class="eyebrow">Explore the App</p>
+              <h2 id="app-title">Connect, manage, and track your training.</h2>
+              <p>From finding trainers to managing training schedules, workout logs, and progress, PTHub helps people who train and trainers track coaching activities in one place.</p>
             </div>
             <ol class="capability-list">
-              <li><span>01</span><strong>Tìm kiếm và kết nối HLV</strong></li>
-              <li><span>02</span><strong>Lịch tập và buổi tập</strong></li>
-              <li><span>03</span><strong>Nhật ký và tiến độ tập luyện</strong></li>
-              <li><span>04</span><strong>Quản lý học viên và gói tập</strong></li>
+              <li><span>01</span><strong>Find and connect with trainers</strong></li>
+              <li><span>02</span><strong>Training schedules and workout sessions</strong></li>
+              <li><span>03</span><strong>Workout logs and training progress</strong></li>
+              <li><span>04</span><strong>Client and training package management</strong></li>
             </ol>
           </div>
-          <div class="screen-grid" role="region" aria-label="Các vị trí dành cho ảnh chụp màn hình ứng dụng" tabindex="0">
+          <div class="screen-grid" role="region" aria-label="Spaces for app screenshots" tabindex="0">
             <figure class="screen-placeholder">
-              <img src="./assets/images/app/app-discover.jpeg" alt="Màn hình khám phá huấn luyện viên trên PTHub" width="1242" height="2688" loading="lazy" decoding="async">
+              <img src="./assets/images/app/app-discover.jpeg" alt="Trainer discovery screen on PTHub" width="1242" height="2688" loading="lazy" decoding="async">
             </figure>
             <figure class="screen-placeholder">
-              <img src="./assets/images/app/app-trainer-profile.jpeg" alt="Màn hình hồ sơ và tiến trình tập luyện trên PTHub" width="1242" height="2688" loading="lazy" decoding="async">
+              <img src="./assets/images/app/app-trainer-profile.jpeg" alt="Profile and training progress screen on PTHub" width="1242" height="2688" loading="lazy" decoding="async">
             </figure>
             <figure class="screen-placeholder">
-              <img src="./assets/images/app/app-training-management.jpeg" alt="Màn hình quản lý buổi tập trên PTHub" width="1242" height="2688" loading="lazy" decoding="async">
+              <img src="./assets/images/app/app-training-management.jpeg" alt="Workout session management screen on PTHub" width="1242" height="2688" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -145,30 +154,30 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <div class="footer-brand">
-          <a class="brand" href="./" aria-label="PTHub — Trang chủ">
-            <img src="./assets/images/logo/logo2.png" alt="Logo PTHub" width="800" height="800">
+          <a class="brand" href="./" aria-label="PTHub — Home">
+            <img src="./assets/images/logo/logo2.png" alt="PTHub logo" width="800" height="800">
           </a>
-          <p>PTHub – Huấn luyện viên quanh bạn. Kết nối người tập với huấn luyện viên Gym, Yoga, Boxing và nhiều bộ môn thể thao khác, đồng thời hỗ trợ quản lý và theo dõi hành trình tập luyện.</p>
+          <p>PTHub — Trainers near you. PTHub connects people who train with trainers in gym training, yoga, boxing, and many other sports, and also helps manage and track the training journey.</p>
         </div>
         <div>
-          <p class="footer-title">Thông tin</p>
+          <p class="footer-title">Information</p>
           <ul class="footer-links">
-            <li><a href="#doi-tuong">Dành cho ai</a></li>
-            <li><a href="#ung-dung">Khám phá ứng dụng</a></li>
+            <li><a href="#doi-tuong">Who It’s For</a></li>
+            <li><a href="#ung-dung">Explore the App</a></li>
           </ul>
         </div>
         <div>
-          <p class="footer-title">Pháp lý &amp; hỗ trợ</p>
+          <p class="footer-title">Legal &amp; Support</p>
           <ul class="footer-links">
-            <li><a href="./privacy/">Chính sách bảo mật</a></li>
-            <li><a href="./terms/">Điều khoản sử dụng</a></li>
+            <li><a href="./privacy/">Privacy Policy</a></li>
+            <li><a href="./terms/">Terms of Service</a></li>
             <li><a href="mailto:pthub.vn@gmail.com">pthub.vn@gmail.com</a></li>
           </ul>
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>© 2026 PTHub. Bản quyền thuộc về PTHub.</span>
-        <span>Tập luyện có dữ liệu. Quản lý có hệ thống.</span>
+        <span>© 2026 PTHub. PTHub owns the copyright.</span>
+        <span>Train with data. Manage systematically.</span>
       </div>
     </footer>
   </body>

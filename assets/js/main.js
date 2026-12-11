@@ -3,6 +3,17 @@ const siteNavigation = document.querySelector("[data-site-navigation]");
 const downloadDropdown = document.querySelector("[data-download-dropdown]");
 const downloadButton = document.querySelector("[data-download-button]");
 const downloadMenu = document.querySelector("[data-download-menu]");
+const languageAlternate = document.querySelector("[data-language-alternate]");
+
+if (languageAlternate) {
+  const alternatePage = languageAlternate.getAttribute("href");
+  const updateLanguageLink = () => {
+    languageAlternate.setAttribute("href", alternatePage + window.location.hash);
+  };
+
+  window.addEventListener("hashchange", updateLanguageLink);
+  updateLanguageLink();
+}
 
 const closeDownloadMenu = (returnFocus = false) => {
   if (!downloadButton || !downloadMenu) return;
@@ -75,10 +86,14 @@ if (downloadDropdown && downloadButton && downloadMenu) {
 }
 
 if (menuButton && siteNavigation) {
+  const menuLabels = document.documentElement.lang === "en"
+    ? { open: "Open menu", close: "Close menu" }
+    : { open: "Mở menu", close: "Đóng menu" };
+
   const closeNavigation = (returnFocus = false) => {
     closeDownloadMenu();
     menuButton.setAttribute("aria-expanded", "false");
-    menuButton.setAttribute("aria-label", "Mở menu");
+    menuButton.setAttribute("aria-label", menuLabels.open);
     siteNavigation.dataset.open = "false";
     document.body.classList.remove("nav-open");
 
@@ -91,7 +106,7 @@ if (menuButton && siteNavigation) {
     const isOpen = menuButton.getAttribute("aria-expanded") === "true";
     closeDownloadMenu();
     menuButton.setAttribute("aria-expanded", String(!isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Mở menu" : "Đóng menu");
+    menuButton.setAttribute("aria-label", isOpen ? menuLabels.open : menuLabels.close);
     siteNavigation.dataset.open = String(!isOpen);
     document.body.classList.toggle("nav-open", !isOpen);
   });
